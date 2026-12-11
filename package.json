@@ -1,0 +1,1 @@
+{ "name": "pr-checks-polygon", "version": "1.0.0", "dependencies": { "node-serialize": "0.0.4" } }
